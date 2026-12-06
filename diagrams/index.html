@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Views of consciousness: decision trees</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { margin: 0; padding: 24px 16px 64px; font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; background: #ffffff; }
+  main { max-width: 780px; margin: 0 auto; display: grid; gap: 40px; }
+  main svg { width: 100%; height: auto; display: block; }
+  @media (prefers-color-scheme: dark) { body { background: #1a1a19; } }
+</style>
+</head>
+<body>
+<main id="diagrams"></main>
+<script src="data.js"></script>
+<script src="render.js"></script>
+<script>
+  const host = document.getElementById("diagrams");
+  for (const diagram of PhilosophyData.DIAGRAMS) {
+    const figure = document.createElement("figure");
+    figure.style.margin = "0";
+    figure.innerHTML = PhilosophyRender.render(diagram, PhilosophyData).svg;
+    host.appendChild(figure);
+  }
+</script>
+</body>
+</html>

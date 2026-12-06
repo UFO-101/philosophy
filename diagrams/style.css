@@ -1,0 +1,50 @@
+/* One stylesheet for every diagram. Change a colour or font here and all six update.
+   After editing, run `node build.js` to refresh the exported files in svg/. */
+
+.philosophy-diagram { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+.philosophy-diagram text { text-anchor: middle; dominant-baseline: central; }
+
+/* Canvas and title */
+.philosophy-diagram .background { fill: #ffffff; }
+.philosophy-diagram .diagram-title { font-size: 22px; font-weight: 600; fill: #1f1f1e; }
+
+/* Question boxes */
+.philosophy-diagram .question rect { fill: #f1efe8; stroke: #b4b2a9; stroke-width: 1; }
+.philosophy-diagram .question .box-title { fill: #2c2c2a; }
+.philosophy-diagram .question .box-line { fill: #5f5e5a; }
+
+/* View (leaf) boxes */
+.philosophy-diagram .leaf rect { fill: #f4f3fe; stroke: #7f77dd; stroke-width: 1; }
+.philosophy-diagram .leaf .box-title { fill: #26215c; }
+.philosophy-diagram .leaf .box-line { fill: #3c3489; }
+
+/* Text inside boxes */
+.philosophy-diagram .box-title { font-size: 15px; font-weight: 600; }
+.philosophy-diagram .box-line { font-size: 13px; }
+.philosophy-diagram .label { font-weight: 600; }
+
+/* Arguments and objections */
+.philosophy-diagram .leaf .tone-argument { fill: #27500a; }
+.philosophy-diagram .leaf .tone-objection { fill: #a32d2d; }
+
+/* Arrows */
+.philosophy-diagram .edge { fill: none; stroke: #888780; stroke-width: 1.5; }
+.philosophy-diagram .arrowhead { fill: none; stroke: #888780; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.philosophy-diagram .edge-label { font-size: 13px; fill: #5f5e5a; }
+.philosophy-diagram text.edge-label[text-anchor="start"] { text-anchor: start; }
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .philosophy-diagram .background { fill: #1a1a19; }
+  .philosophy-diagram .diagram-title { fill: #f1efe8; }
+  .philosophy-diagram .question rect { fill: #2c2c2a; stroke: #5f5e5a; }
+  .philosophy-diagram .question .box-title { fill: #f1efe8; }
+  .philosophy-diagram .question .box-line { fill: #b4b2a9; }
+  .philosophy-diagram .leaf rect { fill: #2a2650; stroke: #7f77dd; }
+  .philosophy-diagram .leaf .box-title { fill: #eeedfe; }
+  .philosophy-diagram .leaf .box-line { fill: #cecbf6; }
+  .philosophy-diagram .leaf .tone-argument { fill: #97c459; }
+  .philosophy-diagram .leaf .tone-objection { fill: #f09595; }
+  .philosophy-diagram .edge, .philosophy-diagram .arrowhead { stroke: #888780; }
+  .philosophy-diagram .edge-label { fill: #b4b2a9; }
+}
