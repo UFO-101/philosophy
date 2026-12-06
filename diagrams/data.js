@@ -86,7 +86,11 @@
       title: "Can AI be conscious, and how would we know?",
       leaves: {
         idealism: [L("Conscious:", "unclear"), L("Test:", "none, AI is in my experience")],
-        physicalism: [L("Conscious:", "yes, if it runs similar algorithms"), L("Test:", "look for the same mechanisms")],
+        physicalism: [
+          L("Conscious:", "yes to the extent that humans are"),
+          "'conscious', if it runs similar algorithms",
+          L("Test:", "look for the same mechanisms"),
+        ],
         monism: [L("Conscious:", "yes, probably"), L("Test:", "analogous physical processes")],
         epiphenomenal: [L("Conscious:", "maybe"), L("Test:", "none, it has no effects")],
         interactionism: [L("Conscious:", "unclear"), L("Test:", "behaviour physics can't predict")],
